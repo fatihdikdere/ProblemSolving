@@ -133,3 +133,8 @@ $RECYCLE.BIN/
 .DS_Store
 
 _NCrunch*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
