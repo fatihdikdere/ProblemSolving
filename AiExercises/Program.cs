@@ -34,3 +34,8 @@ static void PrintGroups(List<List<string>> groups) =>
 
 foreach (var (nums, k) in subarraySumSamples)
     Console.WriteLine(SubarraySumEqualsK.CountByPrefixSum(nums, k));
+
+string[] longestSubstringSamples = ["abcabcbb", "bbbbb", "pwwkew", "", "abba"]; // beklenen: 3, 1, 3, 0, 2
+
+foreach (string sample in longestSubstringSamples)
+    Console.WriteLine(LongestSubstringWithoutRepeatingCharacters.BySlidingWindow(sample));
