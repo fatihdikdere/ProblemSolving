@@ -7,3 +7,18 @@ foreach (string sample in samples)
 
 foreach (string sample in samples)
     Console.WriteLine(FirstUniqueCharacterIndex.ViaDictionaryOrder(sample));
+
+string[][] anagramSamples =
+[
+    ["kaya", "yaka", "masa", "asma", "ev"],
+    ["eat", "tea", "tan", "ate", "nat", "bat"],
+    [""],
+    [],
+    ["a"],
+];
+
+foreach (string[] words in anagramSamples)
+    PrintGroups(GroupAnagrams.BySortedKey(words));
+
+static void PrintGroups(List<List<string>> groups) =>
+    Console.WriteLine(string.Join(", ", groups.Select(g => $"[{string.Join(", ", g)}]")));
