@@ -22,3 +22,15 @@ foreach (string[] words in anagramSamples)
 
 static void PrintGroups(List<List<string>> groups) =>
     Console.WriteLine(string.Join(", ", groups.Select(g => $"[{string.Join(", ", g)}]")));
+
+(int[] nums, int k)[] subarraySumSamples =
+[
+    ([1, 1, 1], 2),
+    ([1, 2, 3], 3),
+    ([1, -1, 0], 0),
+    ([0, 0, 0], 0),
+    ([1, 2, -3, 3], 3),
+]; // beklenen: 2, 2, 3, 6, 3
+
+foreach (var (nums, k) in subarraySumSamples)
+    Console.WriteLine(SubarraySumEqualsK.CountByPrefixSum(nums, k));
