@@ -44,3 +44,18 @@ string[] validParenthesesSamples = ["()", "()[]{}", "(]", "([)]", "{[]}"]; // be
 
 foreach (string sample in validParenthesesSamples)
     Console.WriteLine(ValidParentheses.IsValidByStack(sample));
+
+int[][][] mergeIntervalsSamples =
+[
+    [[1, 3], [2, 6], [8, 10], [15, 18]],
+    [[1, 4], [4, 5]],
+    [],
+    [[1, 4]],
+    [[1, 4], [2, 3]],
+];
+
+foreach (int[][] intervals in mergeIntervalsSamples)
+    PrintIntervals(MergeIntervals.ByGreedyMerge(intervals));
+
+static void PrintIntervals(int[][] intervals) =>
+    Console.WriteLine(string.Join(", ", intervals.Select(i => $"[{i[0]},{i[1]}]")));
