@@ -59,3 +59,17 @@ foreach (int[][] intervals in mergeIntervalsSamples)
 
 static void PrintIntervals(int[][] intervals) =>
     Console.WriteLine(string.Join(", ", intervals.Select(i => $"[{i[0]},{i[1]}]")));
+
+char[][][] islandGridSamples =
+[
+    ToGrid(["11110", "11010", "11000", "00000"]),
+    ToGrid(["11000", "11000", "00100", "00011"]),
+    ToGrid(["00", "00"]),
+    ToGrid(["11", "11"]),
+    ToGrid(["1"]),
+]; // beklenen: 1, 3, 0, 1, 1
+
+foreach (char[][] grid in islandGridSamples)
+    Console.WriteLine(NumberOfIslands.CountIslands(grid));
+
+static char[][] ToGrid(string[] rows) => [.. rows.Select(r => r.ToCharArray())];
