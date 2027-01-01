@@ -39,3 +39,8 @@ string[] longestSubstringSamples = ["abcabcbb", "bbbbb", "pwwkew", "", "abba"]; 
 
 foreach (string sample in longestSubstringSamples)
     Console.WriteLine(LongestSubstringWithoutRepeatingCharacters.BySlidingWindow(sample));
+
+string[] validParenthesesSamples = ["()", "()[]{}", "(]", "([)]", "{[]}"]; // beklenen: true, true, false, false, true
+
+foreach (string sample in validParenthesesSamples)
+    Console.WriteLine(ValidParentheses.IsValidByStack(sample));
