@@ -15,7 +15,7 @@ string[][] anagramSamples =
     [""],
     [],
     ["a"],
-];
+]; // beklenen: [kaya, yaka], [masa, asma], [ev] | [eat, tea, ate], [tan, nat], [bat] | [] | (yok) | [a]
 
 foreach (string[] words in anagramSamples)
     PrintGroups(GroupAnagrams.BySortedKey(words));
@@ -52,7 +52,7 @@ int[][][] mergeIntervalsSamples =
     [],
     [[1, 4]],
     [[1, 4], [2, 3]],
-];
+]; // beklenen: [1,6], [8,10], [15,18] | [1,5] | (yok) | [1,4] | [1,4]
 
 foreach (int[][] intervals in mergeIntervalsSamples)
     PrintIntervals(MergeIntervals.ByGreedyMerge(intervals));

@@ -1,6 +1,6 @@
 namespace AiExercises;
 
-// Adadaki bağlı '1' hücrelerini tek parça sayar ('0' hücreler sudur ve ayırır).
+// Grid'deki bağlı '1' hücrelerini tek ada sayar ('0' hücreler sudur ve ayırır).
 // Zaman: O(rows * cols), Bellek: O(rows * cols) (en kötü durumda rekürsiyon stack'i)
 public static class NumberOfIslands
 {
